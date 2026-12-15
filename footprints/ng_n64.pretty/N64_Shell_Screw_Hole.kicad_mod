@@ -3,11 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "N64 shell screw hole, pad reduced for edge clearance")
 	(tags "mountinghole")
 	(property "Reference" "REF**"
 		(at 0 -3.45 0)
 		(layer "F.SilkS")
-		(uuid "a5540f5a-e211-42b8-a242-6fe46e54d2ce")
+		(uuid "d7c5bbea-5e24-49ef-baee-8104d5abc21a")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +19,7 @@
 	(property "Value" ""
 		(at 0 3.45 0)
 		(layer "F.Fab")
-		(uuid "aac65b1a-4ebf-4da4-acdc-5ed4142d41b8")
+		(uuid "8b7c50c4-248b-4b13-ad5c-5c8975fe6592")
 		(effects
 			(font
 				(size 1 1)
@@ -30,33 +31,21 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "62dcf755-b289-49d6-a288-53448704f078")
+		(uuid "f6408780-81ab-402c-84e3-efd3e511afb8")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "N64 shell screw hole, pad reduced for edge clearance"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8f6c80be-67af-44ec-b570-e6710617fd06")
+		(uuid "8a38d0e7-bbab-46d2-8260-cd073dcc0160")
 		(effects
 			(font
 				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "KiLib_Generator" "mounting_hardware/mounting_hole"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
-		(uuid "7f2e33cf-d800-461a-b16b-1c8e1c67d2ca")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -71,7 +60,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "328ca445-bd36-42be-90be-77c7b74e8c2e")
+		(uuid "f011476e-0772-4ece-ba44-4935849835af")
 	)
 	(fp_circle
 		(center 0 0)
@@ -82,12 +71,12 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "5c071e8e-0517-46f1-8350-80be31766420")
+		(uuid "2d59234b-26af-42d2-9156-8d4803459fb4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "88e81f53-46f5-48aa-925b-d741507bc0ec")
+		(uuid "d9c7daaa-be7d-421e-b188-ad043b7facba")
 		(effects
 			(font
 				(size 1 1)
@@ -102,7 +91,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(zone_connect 2)
-		(uuid "09bb6107-aae8-4a5d-be24-3fc8c21da2fc")
+		(uuid "e5af92cf-ec95-475c-970a-ff9e1c549848")
 	)
 	(embedded_fonts no)
 )
